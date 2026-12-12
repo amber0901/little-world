@@ -10368,6 +10368,272 @@
     "revision": "39dcab3234c6d2ad",
     "gallery": []
   },
+  "golden-eagle": {
+    "id": "ref-golden-eagle",
+    "origin": "reference",
+    "artist": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/960px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg",
+    "kind": "photo",
+    "caption": "参考照片",
+    "role": "reference",
+    "thumb": "/media/ref-golden-eagle-e9f3b92494fd175f/thumb.jpg",
+    "thumbWebp": "/media/ref-golden-eagle-e9f3b92494fd175f/thumb.webp",
+    "card": "/media/ref-golden-eagle-e9f3b92494fd175f/card.jpg",
+    "cardWebp": "/media/ref-golden-eagle-e9f3b92494fd175f/card.webp",
+    "sourceBytes": 164229,
+    "recipeHash": "b810eafe23ceb2959b6bc173fbf2b17f597a5d42ec61a917eaf33f645169591f",
+    "src": "/media/ref-golden-eagle-e9f3b92494fd175f/960.jpg",
+    "webp": "/media/ref-golden-eagle-e9f3b92494fd175f/960.webp",
+    "width": 960,
+    "height": 1200,
+    "variants": [
+      {
+        "width": 512,
+        "height": 640,
+        "src": "/media/ref-golden-eagle-e9f3b92494fd175f/512.jpg",
+        "webp": "/media/ref-golden-eagle-e9f3b92494fd175f/512.webp"
+      },
+      {
+        "width": 960,
+        "height": 1200,
+        "src": "/media/ref-golden-eagle-e9f3b92494fd175f/960.jpg",
+        "webp": "/media/ref-golden-eagle-e9f3b92494fd175f/960.webp"
+      }
+    ],
+    "revision": "e9f3b92494fd175f",
+    "gallery": []
+  },
+  "black-eared-kite": {
+    "id": "ref-black-eared-kite",
+    "origin": "reference",
+    "artist": "sota from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milvus_migrans_lineatus_Enoshima.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Milvus_migrans_lineatus_Enoshima.jpg/960px-Milvus_migrans_lineatus_Enoshima.jpg",
+    "kind": "photo",
+    "caption": "参考照片",
+    "role": "reference",
+    "thumb": "/media/ref-black-eared-kite-f9c1efdd34e7183c/thumb.jpg",
+    "thumbWebp": "/media/ref-black-eared-kite-f9c1efdd34e7183c/thumb.webp",
+    "card": "/media/ref-black-eared-kite-f9c1efdd34e7183c/card.jpg",
+    "cardWebp": "/media/ref-black-eared-kite-f9c1efdd34e7183c/card.webp",
+    "sourceBytes": 123468,
+    "recipeHash": "b810eafe23ceb2959b6bc173fbf2b17f597a5d42ec61a917eaf33f645169591f",
+    "src": "/media/ref-black-eared-kite-f9c1efdd34e7183c/960.jpg",
+    "webp": "/media/ref-black-eared-kite-f9c1efdd34e7183c/960.webp",
+    "width": 960,
+    "height": 1202,
+    "variants": [
+      {
+        "width": 511,
+        "height": 640,
+        "src": "/media/ref-black-eared-kite-f9c1efdd34e7183c/511.jpg",
+        "webp": "/media/ref-black-eared-kite-f9c1efdd34e7183c/511.webp"
+      },
+      {
+        "width": 960,
+        "height": 1202,
+        "src": "/media/ref-black-eared-kite-f9c1efdd34e7183c/960.jpg",
+        "webp": "/media/ref-black-eared-kite-f9c1efdd34e7183c/960.webp"
+      }
+    ],
+    "revision": "f9c1efdd34e7183c",
+    "gallery": []
+  },
+  "peregrine-falcon": {
+    "id": "ref-peregrine-falcon",
+    "origin": "reference",
+    "artist": "Mykola Swarnyk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg/960px-Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+    "kind": "photo",
+    "caption": "参考照片",
+    "role": "reference",
+    "thumb": "/media/ref-peregrine-falcon-4f9dfcfce7216068/thumb.jpg",
+    "thumbWebp": "/media/ref-peregrine-falcon-4f9dfcfce7216068/thumb.webp",
+    "card": "/media/ref-peregrine-falcon-4f9dfcfce7216068/card.jpg",
+    "cardWebp": "/media/ref-peregrine-falcon-4f9dfcfce7216068/card.webp",
+    "sourceBytes": 233911,
+    "recipeHash": "b810eafe23ceb2959b6bc173fbf2b17f597a5d42ec61a917eaf33f645169591f",
+    "src": "/media/ref-peregrine-falcon-4f9dfcfce7216068/960.jpg",
+    "webp": "/media/ref-peregrine-falcon-4f9dfcfce7216068/960.webp",
+    "width": 960,
+    "height": 1168,
+    "variants": [
+      {
+        "width": 526,
+        "height": 640,
+        "src": "/media/ref-peregrine-falcon-4f9dfcfce7216068/526.jpg",
+        "webp": "/media/ref-peregrine-falcon-4f9dfcfce7216068/526.webp"
+      },
+      {
+        "width": 960,
+        "height": 1168,
+        "src": "/media/ref-peregrine-falcon-4f9dfcfce7216068/960.jpg",
+        "webp": "/media/ref-peregrine-falcon-4f9dfcfce7216068/960.webp"
+      }
+    ],
+    "revision": "4f9dfcfce7216068",
+    "gallery": []
+  },
+  "palm-nut-vulture": {
+    "id": "ref-palm-nut-vulture",
+    "origin": "reference",
+    "artist": "Steve Garvie from Dunfermline, Fife, Scotland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Rainbirder_-_Palm-nut_Vulture.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Flickr_-_Rainbirder_-_Palm-nut_Vulture.jpg",
+    "kind": "photo",
+    "caption": "参考照片",
+    "role": "reference",
+    "thumb": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/thumb.jpg",
+    "thumbWebp": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/thumb.webp",
+    "card": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/card.jpg",
+    "cardWebp": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/card.webp",
+    "sourceBytes": 144072,
+    "recipeHash": "b810eafe23ceb2959b6bc173fbf2b17f597a5d42ec61a917eaf33f645169591f",
+    "src": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/800.jpg",
+    "webp": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/800.webp",
+    "width": 800,
+    "height": 527,
+    "variants": [
+      {
+        "width": 640,
+        "height": 422,
+        "src": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/640.jpg",
+        "webp": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/640.webp"
+      },
+      {
+        "width": 800,
+        "height": 527,
+        "src": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/800.jpg",
+        "webp": "/media/ref-palm-nut-vulture-a01ae36ca6943a0f/800.webp"
+      }
+    ],
+    "revision": "a01ae36ca6943a0f",
+    "gallery": []
+  },
+  "cinereous-vulture": {
+    "id": "ref-cinereous-vulture",
+    "origin": "reference",
+    "artist": "PJeganathan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cinereous_Vulture_Aegypius_monachus_Bikaner_Jorbeed_JEG5082.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cinereous_Vulture_Aegypius_monachus_Bikaner_Jorbeed_JEG5082.jpg/960px-Cinereous_Vulture_Aegypius_monachus_Bikaner_Jorbeed_JEG5082.jpg",
+    "kind": "photo",
+    "caption": "参考照片",
+    "role": "reference",
+    "thumb": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/thumb.jpg",
+    "thumbWebp": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/thumb.webp",
+    "card": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/card.jpg",
+    "cardWebp": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/card.webp",
+    "sourceBytes": 16728,
+    "recipeHash": "b810eafe23ceb2959b6bc173fbf2b17f597a5d42ec61a917eaf33f645169591f",
+    "src": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/960.jpg",
+    "webp": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/960.webp",
+    "width": 960,
+    "height": 636,
+    "variants": [
+      {
+        "width": 640,
+        "height": 424,
+        "src": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/640.jpg",
+        "webp": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/640.webp"
+      },
+      {
+        "width": 960,
+        "height": 636,
+        "src": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/960.jpg",
+        "webp": "/media/ref-cinereous-vulture-5365a4ebbcfb8c9a/960.webp"
+      }
+    ],
+    "revision": "5365a4ebbcfb8c9a",
+    "gallery": []
+  },
+  "common-kestrel": {
+    "id": "ref-common-kestrel",
+    "origin": "reference",
+    "artist": "Andreas Trepte",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Common_kestrel_falco_tinnunculus.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Common_kestrel_falco_tinnunculus.jpg/960px-Common_kestrel_falco_tinnunculus.jpg",
+    "kind": "photo",
+    "caption": "参考照片",
+    "role": "reference",
+    "thumb": "/media/ref-common-kestrel-84c264b86da4d72b/thumb.jpg",
+    "thumbWebp": "/media/ref-common-kestrel-84c264b86da4d72b/thumb.webp",
+    "card": "/media/ref-common-kestrel-84c264b86da4d72b/card.jpg",
+    "cardWebp": "/media/ref-common-kestrel-84c264b86da4d72b/card.webp",
+    "sourceBytes": 134423,
+    "recipeHash": "b810eafe23ceb2959b6bc173fbf2b17f597a5d42ec61a917eaf33f645169591f",
+    "src": "/media/ref-common-kestrel-84c264b86da4d72b/908.jpg",
+    "webp": "/media/ref-common-kestrel-84c264b86da4d72b/908.webp",
+    "width": 908,
+    "height": 1280,
+    "variants": [
+      {
+        "width": 454,
+        "height": 640,
+        "src": "/media/ref-common-kestrel-84c264b86da4d72b/454.jpg",
+        "webp": "/media/ref-common-kestrel-84c264b86da4d72b/454.webp"
+      },
+      {
+        "width": 908,
+        "height": 1280,
+        "src": "/media/ref-common-kestrel-84c264b86da4d72b/908.jpg",
+        "webp": "/media/ref-common-kestrel-84c264b86da4d72b/908.webp"
+      }
+    ],
+    "revision": "84c264b86da4d72b",
+    "gallery": []
+  },
+  "osprey": {
+    "id": "ref-osprey",
+    "origin": "reference",
+    "artist": "Chuck Homler / Focus On Wildlife",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Osprey_Perched_Snag_Heislerville.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Osprey_Perched_Snag_Heislerville.jpg/960px-Osprey_Perched_Snag_Heislerville.jpg",
+    "kind": "photo",
+    "caption": "参考照片",
+    "role": "reference",
+    "thumb": "/media/ref-osprey-3e431f5b88404952/thumb.jpg",
+    "thumbWebp": "/media/ref-osprey-3e431f5b88404952/thumb.webp",
+    "card": "/media/ref-osprey-3e431f5b88404952/card.jpg",
+    "cardWebp": "/media/ref-osprey-3e431f5b88404952/card.webp",
+    "sourceBytes": 58052,
+    "recipeHash": "b810eafe23ceb2959b6bc173fbf2b17f597a5d42ec61a917eaf33f645169591f",
+    "src": "/media/ref-osprey-3e431f5b88404952/960.jpg",
+    "webp": "/media/ref-osprey-3e431f5b88404952/960.webp",
+    "width": 960,
+    "height": 640,
+    "variants": [
+      {
+        "width": 640,
+        "height": 427,
+        "src": "/media/ref-osprey-3e431f5b88404952/640.jpg",
+        "webp": "/media/ref-osprey-3e431f5b88404952/640.webp"
+      },
+      {
+        "width": 960,
+        "height": 640,
+        "src": "/media/ref-osprey-3e431f5b88404952/960.jpg",
+        "webp": "/media/ref-osprey-3e431f5b88404952/960.webp"
+      }
+    ],
+    "revision": "3e431f5b88404952",
+    "gallery": []
+  },
   "pelican-family": {
     "id": "zoo-20261114-01",
     "origin": "family",

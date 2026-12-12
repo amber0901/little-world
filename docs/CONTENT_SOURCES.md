@@ -123,3 +123,17 @@
 本轮新增38项内容，详见[动物与甲虫研究](MORE_NATURE_RESEARCH.md)、[国家地标研究](MORE_PLACES_RESEARCH.md)和[讲解审阅](NARRATION_REVIEW.md)。国家开场只表示当前地图入口，不声称所示照片拍于该国。
 
 指定名称补充：眼镜凯门鳄、加拉帕戈斯象龟类群已新增；毛象大兜虫与亚达伯拉象龟补充既有条目的中文别名，详见[核对记录](REQUESTED_ANIMALS.md)。
+
+## 猛禽补充
+
+地图位置和国家关联采用已记录的部分野外分布示例。黑耳鸢按黑鸢东亚亚种介绍。白头海雕沿用既有条目和配图，补充常用名“白头鹰”和幼鸟换羽知识，依据[康奈尔鸟类实验室](https://www.allaboutbirds.org/guide/Bald_Eagle/id/)。
+
+| 条目 | 英文名 | 依据 |
+|---|---|---|
+| 金雕 (golden-eagle) | Golden eagle | [资料 1](https://www.allaboutbirds.org/guide/Golden_Eagle/id/) · [资料 2](https://www.allaboutbirds.org/guide/golden_eagle/maps-range) · [资料 3](https://lcj.xinjiang.gov.cn/lcj/xxgkml/202108/df96e309fcde40caae5829636e71e68f.shtml) |
+| 黑耳鸢 (black-eared-kite) | Black-eared kite | [资料 1](https://tsgw.taian.gov.cn/art/2026/1/21/art_363607_10320265.html) · [资料 2](https://www.lcsd.gov.hk/en/green/birds/overview/bird_2.html) · [资料 3](https://commons.wikimedia.org/wiki/File:Milvus_migrans_lineatus_Enoshima.jpg) |
+| 游隼 (peregrine-falcon) | Peregrine falcon | [资料 1](https://www.allaboutbirds.org/guide/Peregrine_Falcon/overview) · [资料 2](https://www.rspb.org.uk/birds-and-wildlife/peregrine-falcon) · [资料 3](https://yllhj.beijing.gov.cn/ztxx/ysdw/ml/202504/t20250422_4071634.shtml) |
+| 棕榈鹫 (palm-nut-vulture) | Palm-nut vulture | [资料 1](https://datazone.birdlife.org/species/factsheet/palm-nut-vulture-gypohierax-angolensis) · [资料 2](https://redlist.sanbi.org/species.php?species=3413-1) · [资料 3](https://ugandawildlife.org/wp-content/uploads/2023/09/UWA-Birds-Report-2019.pdf#page=64) |
+| 秃鹫 (cinereous-vulture) | Cinereous vulture | [资料 1](https://datazone.birdlife.org/species/factsheet/cinereous-vulture-aegypius-monachus) · [资料 2](https://4vultures.org/blog/watch-how-cinereous-vultures-utilize-surrounding-landscape-for-energy-efficient-soaring-flight/) · [资料 3](https://yllhj.beijing.gov.cn/ztxx/ysdw/ml/202504/t20250422_4071634.shtml) |
+| 红隼 (common-kestrel) | Common kestrel | [资料 1](https://www.rspb.org.uk/birds-and-wildlife/kestrel) · [资料 2](https://datazone.birdlife.org/species/factsheet/common-kestrel-falco-tinnunculus) |
+| 鹗 (osprey) | Osprey | [资料 1](https://www.allaboutbirds.org/guide/Osprey/overview) · [资料 2](https://www.nature.scot/plants-animals-and-fungi/birds/freshwater-birds/osprey) · [资料 3](https://yllhj.beijing.gov.cn/ztxx/ysdw/ml/202504/t20250422_4071634.shtml) |

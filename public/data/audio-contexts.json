@@ -33,7 +33,13 @@
     "jiuzhaigou": "/audio/context-CHN-jiuzhaigou-a9482b088428d88a.m4a",
     "harlequin-ladybird": "/audio/context-CHN-harlequin-ladybird-35ec151301e79611.m4a",
     "binturong": "/audio/context-CHN-binturong-d7794fec6fdbb6d8.m4a",
-    "chinese-pangolin": "/audio/context-CHN-chinese-pangolin-ab46ca2b7522d83e.m4a"
+    "chinese-pangolin": "/audio/context-CHN-chinese-pangolin-ab46ca2b7522d83e.m4a",
+    "golden-eagle": "/audio/context-CHN-golden-eagle-7011fef6e4ef45cc.m4a",
+    "black-eared-kite": "/audio/context-CHN-black-eared-kite-5035d6d4709d2b3c.m4a",
+    "peregrine-falcon": "/audio/context-CHN-peregrine-falcon-27160dac8159bec4.m4a",
+    "cinereous-vulture": "/audio/context-CHN-cinereous-vulture-67af67b98364954d.m4a",
+    "common-kestrel": "/audio/context-CHN-common-kestrel-160d9402f6f2aba6.m4a",
+    "osprey": "/audio/context-CHN-osprey-2a47c22d1807bd96.m4a"
   },
   "IND": {
     "indian-rhino": "/audio/context-IND-indian-rhino-019367e7faa8191d.m4a",
@@ -76,7 +82,8 @@
     "snow-leopard": "/audio/context-MNG-snow-leopard-e02004fc7b5fc5aa.m4a",
     "wolf": "/audio/context-MNG-wolf-054df24bea13802b.m4a",
     "camel": "/audio/context-MNG-camel-6b0c3189c2e32ed0.m4a",
-    "genghis-statue": "/audio/context-MNG-genghis-statue-b69c2a6a2c207e73.m4a"
+    "genghis-statue": "/audio/context-MNG-genghis-statue-b69c2a6a2c207e73.m4a",
+    "cinereous-vulture": "/audio/context-MNG-cinereous-vulture-13ed49a74d158d0d.m4a"
   },
   "JPN": {
     "rhinoceros-beetle": "/audio/context-JPN-rhinoceros-beetle-28e21576d01064ef.m4a",
@@ -88,7 +95,8 @@
     "jewel-beetle": "/audio/context-JPN-jewel-beetle-4ef314fc93c922a4.m4a",
     "rice-weevil": "/audio/context-JPN-rice-weevil-f15243be9d447559.m4a",
     "himeji-castle": "/audio/context-JPN-himeji-castle-6ad3db678d12da9c.m4a",
-    "harlequin-ladybird": "/audio/context-JPN-harlequin-ladybird-bc04938ab8fafdc5.m4a"
+    "harlequin-ladybird": "/audio/context-JPN-harlequin-ladybird-bc04938ab8fafdc5.m4a",
+    "black-eared-kite": "/audio/context-JPN-black-eared-kite-e467e29981642a6c.m4a"
   },
   "THA": {
     "asian-elephant": "/audio/context-THA-asian-elephant-4f12567b24f22d45.m4a",
@@ -212,7 +220,10 @@
     "common-dor-beetle": "/audio/context-GBR-common-dor-beetle-f0fe34cdcffbe527.m4a",
     "violet-oil-beetle": "/audio/context-GBR-violet-oil-beetle-f4d98bf13aead61c.m4a",
     "tansy-beetle": "/audio/context-GBR-tansy-beetle-f6b6057d426ddf89.m4a",
-    "two-spot-ladybird": "/audio/context-GBR-two-spot-ladybird-f76f18a4057f8b8c.m4a"
+    "two-spot-ladybird": "/audio/context-GBR-two-spot-ladybird-f76f18a4057f8b8c.m4a",
+    "peregrine-falcon": "/audio/context-GBR-peregrine-falcon-21b5057380233f9e.m4a",
+    "common-kestrel": "/audio/context-GBR-common-kestrel-f1629ba1477641d1.m4a",
+    "osprey": "/audio/context-GBR-osprey-a04dbf641fa3ebf0.m4a"
   },
   "FRA": {
     "red-fox": "/audio/context-FRA-red-fox-6f91c541784cad7e.m4a",
@@ -245,7 +256,8 @@
     "common-dor-beetle": "/audio/context-FRA-common-dor-beetle-8eb5974da353a16b.m4a",
     "violet-oil-beetle": "/audio/context-FRA-violet-oil-beetle-6af03d4d572489c7.m4a",
     "rosemary-beetle": "/audio/context-FRA-rosemary-beetle-968ee4153f6e0ab2.m4a",
-    "two-spot-ladybird": "/audio/context-FRA-two-spot-ladybird-887b631c6f550120.m4a"
+    "two-spot-ladybird": "/audio/context-FRA-two-spot-ladybird-887b631c6f550120.m4a",
+    "common-kestrel": "/audio/context-FRA-common-kestrel-b8df1ac884c4dad7.m4a"
   },
   "DEU": {
     "red-fox": "/audio/context-DEU-red-fox-1435e7957554d34b.m4a",
@@ -283,7 +295,8 @@
     "caterpillar-hunter": "/audio/context-ESP-caterpillar-hunter-b3986ee12d5bec33.m4a",
     "sagrada-familia": "/audio/context-ESP-sagrada-familia-62c6c30aa4b226ca.m4a",
     "alhambra": "/audio/context-ESP-alhambra-0f019182dbdd81f7.m4a",
-    "rosemary-beetle": "/audio/context-ESP-rosemary-beetle-c3783abe3d41d344.m4a"
+    "rosemary-beetle": "/audio/context-ESP-rosemary-beetle-c3783abe3d41d344.m4a",
+    "cinereous-vulture": "/audio/context-ESP-cinereous-vulture-5fbf9c89bfc19c97.m4a"
   },
   "ITA": {
     "octopus": "/audio/context-ITA-octopus-83bdb83985c2301d.m4a",
@@ -357,7 +370,8 @@
     "mount-kenya": "/audio/context-KEN-mount-kenya-628f922cbb3f2e06.m4a",
     "pelican-family": "/audio/context-KEN-pelican-family-99488d179b3650a2.m4a",
     "white-rhino": "/audio/context-KEN-white-rhino-7cace8ec9b5d3aa0.m4a",
-    "tortoise-family": "/audio/context-KEN-tortoise-family-97da49f612b33af5.m4a"
+    "tortoise-family": "/audio/context-KEN-tortoise-family-97da49f612b33af5.m4a",
+    "palm-nut-vulture": "/audio/context-KEN-palm-nut-vulture-3cb230ac56118ec7.m4a"
   },
   "TZA": {
     "hippo": "/audio/context-TZA-hippo-2a75461f4be87a09.m4a",
@@ -391,7 +405,8 @@
     "table-mountain": "/audio/context-ZAF-table-mountain-0fc6280c71abca69.m4a",
     "white-rhino": "/audio/context-ZAF-white-rhino-74017e84b8a82e2c.m4a",
     "tortoise-family": "/audio/context-ZAF-tortoise-family-6654095cbd5f7b7a.m4a",
-    "boulders-beach": "/audio/context-ZAF-boulders-beach-4dc7c5061519547b.m4a"
+    "boulders-beach": "/audio/context-ZAF-boulders-beach-4dc7c5061519547b.m4a",
+    "palm-nut-vulture": "/audio/context-ZAF-palm-nut-vulture-8e32c28bd3263db1.m4a"
   },
   "MDG": {
     "lemur": "/audio/context-MDG-lemur-987fae341afd4934.m4a",
@@ -434,7 +449,10 @@
     "sea-otter": "/audio/context-CAN-sea-otter-497f527a613348af.m4a",
     "niagara-falls": "/audio/context-CAN-niagara-falls-944a5bbb232995c7.m4a",
     "banff-national-park": "/audio/context-CAN-banff-national-park-a59ac2c7dac73605.m4a",
-    "striped-cucumber-beetle": "/audio/context-CAN-striped-cucumber-beetle-42c438ed165a5df5.m4a"
+    "striped-cucumber-beetle": "/audio/context-CAN-striped-cucumber-beetle-42c438ed165a5df5.m4a",
+    "golden-eagle": "/audio/context-CAN-golden-eagle-7e9eedcfcdb0ab0e.m4a",
+    "peregrine-falcon": "/audio/context-CAN-peregrine-falcon-08062e1e382eba19.m4a",
+    "osprey": "/audio/context-CAN-osprey-bac97afc6d5b21d6.m4a"
   },
   "USA": {
     "polar-bear": "/audio/context-USA-polar-bear-8b80772d9a093f41.m4a",
@@ -472,7 +490,10 @@
     "niagara-falls": "/audio/context-USA-niagara-falls-7dbdca32ca937374.m4a",
     "grand-canyon": "/audio/context-USA-grand-canyon-06b710c605b9f902.m4a",
     "tortoise-family": "/audio/context-USA-tortoise-family-32f523633faab0c0.m4a",
-    "striped-cucumber-beetle": "/audio/context-USA-striped-cucumber-beetle-adf7d407a3cab423.m4a"
+    "striped-cucumber-beetle": "/audio/context-USA-striped-cucumber-beetle-adf7d407a3cab423.m4a",
+    "golden-eagle": "/audio/context-USA-golden-eagle-bb11c3939676659c.m4a",
+    "peregrine-falcon": "/audio/context-USA-peregrine-falcon-ab10a2cdc258e294.m4a",
+    "osprey": "/audio/context-USA-osprey-8d7d87bd15519d75.m4a"
   },
   "MEX": {
     "bald-eagle": "/audio/context-MEX-bald-eagle-6663c60bb94d3598.m4a",
@@ -749,7 +770,8 @@
     "gorilla": "/audio/context-UGA-gorilla-ef6de49aefca2dc0.m4a",
     "olive-baboon": "/audio/context-UGA-olive-baboon-e21ffc92d038c88d.m4a",
     "grey-crowned-crane": "/audio/context-UGA-grey-crowned-crane-a03f4fe08ce2c68a.m4a",
-    "bwindi-forest": "/audio/context-UGA-bwindi-forest-c0d66d44840ae771.m4a"
+    "bwindi-forest": "/audio/context-UGA-bwindi-forest-c0d66d44840ae771.m4a",
+    "palm-nut-vulture": "/audio/context-UGA-palm-nut-vulture-5126ffae29534769.m4a"
   },
   "RWA": {
     "hippo": "/audio/context-RWA-hippo-b4be39855b727b65.m4a",

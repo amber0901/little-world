@@ -126,13 +126,13 @@
       "inputHash": "1c86c7da5a5ced3ddfcccca02a058bc321a66787e6f4c1e5db30645805c66abe"
     },
     "bald-eagle": {
-      "audioHash": "57080cff1df87cd84ac0c7715ba4ab2cc04c2ad5ee3df9443f994c9fc27bd05a",
-      "sourceHash": "8757dfe0ccf090ff3de6642bdd4dde25376273aa44f3c6fdf5aeb6fa262a4ba4",
-      "durationSeconds": 24.0248,
-      "gainDb": 0.87,
-      "url": "/audio/bald-eagle-57080cff1df87cd8.m4a",
-      "textHash": "9e6513c388759a682e489250cb0a47fc4881851a59b8e349a5a8582bd11334a7",
-      "inputHash": "c73a38e41f6b6ba57364d57419cf69dd4967ab059ea76075563c5ced8d4035bc"
+      "audioHash": "a2920d7d81b3e70aaff1021e8431d71189365544a503892689d57a2696dda8a9",
+      "sourceHash": "0a6ecc6a9c2893f34795674bea6a341425683c7c644f4ff6f7505d672101311a",
+      "durationSeconds": 30.7485,
+      "gainDb": 1.0,
+      "url": "/audio/bald-eagle-a2920d7d81b3e70a.m4a",
+      "textHash": "9d6026c7e4edb437586f28ca9a589db51416e9bbdaca433f5a04c38ac957928f",
+      "inputHash": "a63996d93a72ac3f8d7cbad5b5d119b7f49b53ebc6eb406b03588b7b9e63ffbb"
     },
     "jaguar": {
       "audioHash": "ac87a00864071081d76443365a0e9a109f106bc6ea165b6f1bd3beebc464caf4",
@@ -2519,6 +2519,69 @@
       "textHash": "c8c3cab58d97acde09abb8c4144634a65a95dd6452d5a54b5d4d5f2adc00724e",
       "inputHash": "021c91b7df3d2b19ba70295b5f504c08fcdb73b6d3d1477c2edd8c4f7703b272"
     },
+    "golden-eagle": {
+      "audioHash": "3f37287eb0ba99153b2f7fb2f9702ff1ecaecba31acd3948468237512e4c685f",
+      "sourceHash": "ab899807d32897565ad9d4f7615b46f3b89545fc227953137c6c67a03a338d9f",
+      "durationSeconds": 28.2626,
+      "gainDb": 1.1,
+      "url": "/audio/golden-eagle-3f37287eb0ba9915.m4a",
+      "textHash": "7a957d6217679a197e93c68071809b1f7bc1e5e9973c9f2d4672df986aad929c",
+      "inputHash": "53bb2caddd4e336bdd35b76e5314797e5487379620fc42a20056b32598b69871"
+    },
+    "black-eared-kite": {
+      "audioHash": "569c7c360b64a54c195ebd4ee878352c9ec8522fefbf148506dc6288731e7232",
+      "sourceHash": "af304de54f73e360fed4bb0d99b7c16f4be0804f012af3d1164f097dbd24b7a6",
+      "durationSeconds": 28.1198,
+      "gainDb": 0.86,
+      "url": "/audio/black-eared-kite-569c7c360b64a54c.m4a",
+      "textHash": "9c2a3e6db1893afa19802b34b203d37fb07e2dd4fb594c37e22e119ee704c948",
+      "inputHash": "28e7d5cf37b88ff06bb2a07aa70e7cfc71a0e94c2b514d1491b0fe11e857d6b0"
+    },
+    "peregrine-falcon": {
+      "audioHash": "2187846d3965ae78ac8a5ea84417ed7ff07cee1ad2fe5c0c5e5134c03ea5b027",
+      "sourceHash": "29e2e9c6667c2be3001c85532276ca8545ba0cca970c55f667a6ce4ce2f585e5",
+      "durationSeconds": 22.5797,
+      "gainDb": 0.97,
+      "url": "/audio/peregrine-falcon-2187846d3965ae78.m4a",
+      "textHash": "9b5d002d10882b45eef83fff6415baa090b260fa6f138d74ae12d920217c3cd5",
+      "inputHash": "693938983200f21c19f94e15b9c22aab65de7ce11453a89151106680f4ce8680"
+    },
+    "palm-nut-vulture": {
+      "audioHash": "5398e0af32b8886b5726ff8e1b668e00b86a79fbd46080720f63fcd5287b2176",
+      "sourceHash": "f254bd97b8e6e8d75d985fdf66eec3a6c40eb2db8343be0c01ce61d1b0e2e33f",
+      "durationSeconds": 28.1668,
+      "gainDb": 0.88,
+      "url": "/audio/palm-nut-vulture-5398e0af32b8886b.m4a",
+      "textHash": "36d83482459c27119cd67d3093eb1cd8755d4599ba4a931bf463c3b90c45d28c",
+      "inputHash": "8403fd9691c81d069d1c29b1634fe66a51cb82b7ee04c527e2a2647a8f679329"
+    },
+    "cinereous-vulture": {
+      "audioHash": "bd8e0c29a852b6576a728b528205a2fff3f1f90cb2df8afed2c66899e4d46ed9",
+      "sourceHash": "388e369b9b2a40cce7424599c12bdc964b50d17cefadaea65d01a2b62832bb7d",
+      "durationSeconds": 26.735,
+      "gainDb": 0.85,
+      "url": "/audio/cinereous-vulture-bd8e0c29a852b657.m4a",
+      "textHash": "873e0dc6b232aba41ffd86cc76c6ae1ff69f2f670aec5908b5b703a613f4fa66",
+      "inputHash": "19019a2989d704532e74f2247da973a80525203ff0249d52126590eb3b25cfa1"
+    },
+    "common-kestrel": {
+      "audioHash": "7307f5190d7c3feea8dc82b9baf245698013849e74be01442f490373ca6bd427",
+      "sourceHash": "0be03249e873863aef0fcbd880f9dff66e3e42954635a1567096e6a5538283c0",
+      "durationSeconds": 30.223,
+      "gainDb": 0.84,
+      "url": "/audio/common-kestrel-7307f5190d7c3fee.m4a",
+      "textHash": "bc730fe5364eb92d28365043589c44d1d82fa8ed5c869aa1e3dbd2aaf3b90e5e",
+      "inputHash": "695b3b9826e6f2c39ea261d8edaafcbff796188f6dcd8368cc5c0f609ee1860f"
+    },
+    "osprey": {
+      "audioHash": "e0d0d4cfac8527e688572d4d350c9eae35b5409a87f553c029e3a8485b193685",
+      "sourceHash": "178d0ca119a938cd56235d3f6e0ebc106ec64df196f028eb4321bc805a3ec710",
+      "durationSeconds": 27.452,
+      "gainDb": 0.88,
+      "url": "/audio/osprey-e0d0d4cfac8527e6.m4a",
+      "textHash": "be3606243f9673aea34f794dab1a5febc0857df390d9a24f10bb4df2ed91382d",
+      "inputHash": "2837939382062bfdff72681e259034d9dd887d6bed047067b8224452fd4f9549"
+    },
     "CHN": {
       "audioHash": "a930da756851d33635d337553d2bf5bce9d0443e786adfd0a0a398b12c61b863",
       "sourceHash": "2560148abcbc7473b3d09bb3dde0cebd34349fd0a8c61ad0e0db0f81e691721f",
@@ -3563,6 +3626,60 @@
       "textHash": "b6f1002267b77b7325e15140b164061bc046019b719f4c73dfa5a7adbccda341",
       "inputHash": "8f0b0469b9ceba08da93ae1e84b4f87ea0a8f15a8b1b2deaeef4d1cf1602f8b7"
     },
+    "context-CHN-golden-eagle": {
+      "audioHash": "7011fef6e4ef45cc70e785f2fbb2924f3f48496cf95bd044153de74f5bbab26a",
+      "sourceHash": "57dcd973da9c4e4b807138c2edb8198df32102a7f0249e7785b6531c17eb3fdd",
+      "durationSeconds": 4.8133,
+      "gainDb": 2.16,
+      "url": "/audio/context-CHN-golden-eagle-7011fef6e4ef45cc.m4a",
+      "textHash": "245c632f5459c3993c7faac62cf850aa4e187ab3b85dcb524a0c1f0496550cf7",
+      "inputHash": "555bb09f3c0c5f4d171d6a8d5085049fd7d4b41ff003669bffc5664d2166e59b"
+    },
+    "context-CHN-black-eared-kite": {
+      "audioHash": "5035d6d4709d2b3c1dd3fb9f6e92df6e1189ddb99546ab34116b846119bb9589",
+      "sourceHash": "e02a63d5610b5f09123fd4acdeed847d39ebfd990115b176af00db2ccfc8ac89",
+      "durationSeconds": 5.2424,
+      "gainDb": 1.55,
+      "url": "/audio/context-CHN-black-eared-kite-5035d6d4709d2b3c.m4a",
+      "textHash": "c186ab33f2ec1f5763b963b680ef5b6a6d5bb60684f49cf265c148d37fb4cc4c",
+      "inputHash": "a372d025fe2f8a3f3dae9b4a627cb3e1e3dd1ba168e47a88a78041d3945b5552"
+    },
+    "context-CHN-peregrine-falcon": {
+      "audioHash": "27160dac8159bec4f9e576702c65d1906a1b4af76ea5c5002b9dfb1166948eb2",
+      "sourceHash": "619d5089b132b1aa516e26a7b83f997b8a28a498870aa5c91d7afa506694352a",
+      "durationSeconds": 4.2403,
+      "gainDb": 3.13,
+      "url": "/audio/context-CHN-peregrine-falcon-27160dac8159bec4.m4a",
+      "textHash": "52a66a13bc3adfee072bb388e594dd2b63013a744fbaddf94ce10ef916457d6f",
+      "inputHash": "42accf787cc0b63f22490367a5634e560775b9e6c1df574112845f7f155da544"
+    },
+    "context-CHN-cinereous-vulture": {
+      "audioHash": "67af67b98364954d335fd789efb68866af52e08155395557dbf3193bf9bb6f0e",
+      "sourceHash": "c4b1eec7ef8afabdc59e95d2283d80b067b60775549239a1999a8120f1da5136",
+      "durationSeconds": 4.9104,
+      "gainDb": 2.53,
+      "url": "/audio/context-CHN-cinereous-vulture-67af67b98364954d.m4a",
+      "textHash": "5fbd31f8af2c5c69d08349621162f289be370e77623f322b62e35f7c55a29a62",
+      "inputHash": "1d74e4668bc59db15bf38fdeb6ab9f4bbd8438bd998ed5007765fe75e5535594"
+    },
+    "context-CHN-common-kestrel": {
+      "audioHash": "160d9402f6f2aba6cd3a29e0b2d5c2c1add8af81b948c4872e1d52ad78b751ce",
+      "sourceHash": "a5fed076d0a6a6baced47af4a46cc9f99955b0672262943e2e113d7dc10d2db4",
+      "durationSeconds": 4.3353,
+      "gainDb": 5.59,
+      "url": "/audio/context-CHN-common-kestrel-160d9402f6f2aba6.m4a",
+      "textHash": "232c80a35dfddc27caccecb091db4710e90e8d7848db8f916ae959d1d463c623",
+      "inputHash": "855cb3d7018297f623138377a6659c70f90441b190ae036c41b72d8d8fcd56a6"
+    },
+    "context-CHN-osprey": {
+      "audioHash": "2a47c22d1807bd96d9b4b9a3be93bdbdf7e1758d32c98cf306480ea2736272c7",
+      "sourceHash": "0fa58180dce65119db7046f7bea9469faf2e8e45abdf3ceb73b4ab8eb1e1f21e",
+      "durationSeconds": 4.05,
+      "gainDb": 2.64,
+      "url": "/audio/context-CHN-osprey-2a47c22d1807bd96.m4a",
+      "textHash": "d90df7ce58d5dd93eedf57af8a710e088dbd536dca19c497b1502e4c0088ee8a",
+      "inputHash": "176f696cb5dd909dcf9a4bd7e974eccb859efdc8e721e374620ad5e4b368ecd5"
+    },
     "context-IND-indian-rhino": {
       "audioHash": "019367e7faa8191ddee609a068e3428186bf65ca594f2d1f52bf9f8d617082d5",
       "sourceHash": "6e914f3927acbad836aa052246c160f8a2a40c3da382f084f874a029bbca24e8",
@@ -3878,6 +3995,15 @@
       "textHash": "303125b4b38b83eed3613695baa198bb6112ec4b05c53c1ef6e6ae888a3e21db",
       "inputHash": "e0151ba46922cc0faa70e711dad5e2e8da8180b91bdd661b78b94f6bbcef9d32"
     },
+    "context-MNG-cinereous-vulture": {
+      "audioHash": "13ed49a74d158d0d1e8f4474120d26f6873cea4f26b4523391ebc984e97b27f9",
+      "sourceHash": "43bfd144f494d210274eaf88924ea54448418c764f2c66b78f05d2cebf7ae4b3",
+      "durationSeconds": 4.7168,
+      "gainDb": 1.9,
+      "url": "/audio/context-MNG-cinereous-vulture-13ed49a74d158d0d.m4a",
+      "textHash": "170a3ffc28f00b693632d2ed446d11dc3bc78833212e25f12486bb3ae1eaafca",
+      "inputHash": "132af665e25a0c7a3a6641720343d40a44a06e102f7948b2012010ab984242a3"
+    },
     "context-JPN-rhinoceros-beetle": {
       "audioHash": "28e21576d01064efc8b44f6f9006d23cdd52ea5414e26cbe4a5de1b0684d179c",
       "sourceHash": "73486846699c73e3515c2c750ea20d402434a7d82ba2963516ec59805eb3fd6b",
@@ -3967,6 +4093,15 @@
       "url": "/audio/context-JPN-harlequin-ladybird-bc04938ab8fafdc5.m4a",
       "textHash": "2e095bc1b0f6c0e455f345603dcb1e2f48f3ec6b09136e6ac8e5cea701a11a87",
       "inputHash": "87bd2d931cbf550417d7cb7c796e797301423cea2e61d893eccfc6357b4baebc"
+    },
+    "context-JPN-black-eared-kite": {
+      "audioHash": "e467e29981642a6ccb0dee3b20997622931510fbd753df722da795341284d94e",
+      "sourceHash": "060c19b87e3ae830936ddd0333db46985f3598a34c803572ceec8784579dcd31",
+      "durationSeconds": 4.5753,
+      "gainDb": 2.24,
+      "url": "/audio/context-JPN-black-eared-kite-e467e29981642a6c.m4a",
+      "textHash": "b4894296d70c939b5dab8e19bab000a294bfa4ad623d705dc301161aaca34683",
+      "inputHash": "c24112347929dc63cde2dfe5fc9c5b4429ed37799d3c0ffccbb9b139b54b17ff"
     },
     "context-THA-asian-elephant": {
       "audioHash": "4f12567b24f22d450513a06c597b4529385adf076ae1b522ba0646f6bb67321c",
@@ -4940,6 +5075,33 @@
       "textHash": "d6e1b58dbaa40b7cb3678ccac72aeda37932f2188448c78c3fe1425f3f6013ab",
       "inputHash": "b05839fee59472e24a5fd06714e5cf14f277179aa491d47ea01df70eb696a650"
     },
+    "context-GBR-peregrine-falcon": {
+      "audioHash": "21b5057380233f9e7f99d3654e9341b5cd43f70c5b15b6a6f195aa1a72f0e809",
+      "sourceHash": "480505397ebd67958d51f775deb1264eea55f173184deb160284e99e703fa8cf",
+      "durationSeconds": 4.2402,
+      "gainDb": 3.27,
+      "url": "/audio/context-GBR-peregrine-falcon-21b5057380233f9e.m4a",
+      "textHash": "9da201934caf1852fb82c4a3323dc69b1dbb655e77f88ebd952748e691726245",
+      "inputHash": "1e4990d3e6d69fb023126a3284bf98ba59cd1be8a8717560b34a43485409f045"
+    },
+    "context-GBR-common-kestrel": {
+      "audioHash": "f1629ba1477641d17dbd81d3349db0b0aad82a32d248b9e40291c927a18e4b98",
+      "sourceHash": "cde3fca7e63503a78793b31594b9d72d675449a75601068de67f4b74800bee18",
+      "durationSeconds": 4.3365,
+      "gainDb": 4.76,
+      "url": "/audio/context-GBR-common-kestrel-f1629ba1477641d1.m4a",
+      "textHash": "e213de5249e253f56d47d76f0dacd2db3d59e783966a118546617c36afe6c49f",
+      "inputHash": "d9866c41681eb263f50655a84e6b85e058e2dc25da78a758fe2f7b522e97d4e9"
+    },
+    "context-GBR-osprey": {
+      "audioHash": "a04dbf641fa3ebf05053b4543e58111a1d64e8510aa54218ecc99a18a62fc2eb",
+      "sourceHash": "2abe030a5a392a9b86a9ce12157e594e8de5b12a2230b536d3c47f92eb9f0485",
+      "durationSeconds": 3.9063,
+      "gainDb": 1.1,
+      "url": "/audio/context-GBR-osprey-a04dbf641fa3ebf0.m4a",
+      "textHash": "b8a92443b2164fdb1936fc2ea56577a18f379f5fb62e1e1c9b720661509879bc",
+      "inputHash": "11e608cfcf0e662c2f1e6ac6a00727125c621f33c74b4a9a63f108f2699569b4"
+    },
     "context-FRA-red-fox": {
       "audioHash": "6f91c541784cad7e8c0d36d6cd4c5f1312a9e68a217b624fd73f51af64379245",
       "sourceHash": "eaca3d951c9b95a07a7205fb25e349ab655af10ad3c3b9433040729c2f1fad83",
@@ -5218,6 +5380,15 @@
       "url": "/audio/context-FRA-two-spot-ladybird-887b631c6f550120.m4a",
       "textHash": "3509623ba92bfde411ad69854c76c6d8069050cb0bb357b863d9a375aa8db8cb",
       "inputHash": "f29708464002a11bf610af516bc69f389de2b8a94e561d9c033c4ff517d865f1"
+    },
+    "context-FRA-common-kestrel": {
+      "audioHash": "b8df1ac884c4dad7adf4b82b5961e12bcd6603b1b4bdd4e53a18f06156659242",
+      "sourceHash": "7402f1dd528e22f67ca3cdd718766152848355e14f4bfaa5ac1b1861d378cdbb",
+      "durationSeconds": 4.1908,
+      "gainDb": 1.47,
+      "url": "/audio/context-FRA-common-kestrel-b8df1ac884c4dad7.m4a",
+      "textHash": "3e5fa0bd849a402b442cceda86fee687bde0410d808580c38dd5b8d7a9c04e92",
+      "inputHash": "05e48abc41b11a6208d8293fa3392953927c356a7f48be29b22285f3834f0012"
     },
     "context-DEU-red-fox": {
       "audioHash": "1435e7957554d34bf0779e2e66ba9ead04236e480bc15fe33a0c926aeaa3563b",
@@ -5524,6 +5695,15 @@
       "url": "/audio/context-ESP-rosemary-beetle-c3783abe3d41d344.m4a",
       "textHash": "84d550d9abbb8ec182c5255947390b80ca188c7761b8daab159d0911a6f8675c",
       "inputHash": "86556d6bfdefb463b2dde943095955710566a58a6480cdd7ea5da29ce309f7da"
+    },
+    "context-ESP-cinereous-vulture": {
+      "audioHash": "5fbf9c89bfc19c972b5eeec9892d35a3726391becc6fcc367c1c96121905a309",
+      "sourceHash": "947ddcd6e0b1cc89d421d8eac1ecbf05baca9e17c12ef55e31dad15e7560347f",
+      "durationSeconds": 4.7654,
+      "gainDb": 2.32,
+      "url": "/audio/context-ESP-cinereous-vulture-5fbf9c89bfc19c97.m4a",
+      "textHash": "2633471331cb11752a608281dcc0c4e175c13913554a7615db549d01718253ef",
+      "inputHash": "42655c1ae22f81aeccf1d1f1f8fbffd9b6dd644caf4e5ce0db8daffe7433f461"
     },
     "context-ITA-octopus": {
       "audioHash": "83bdb83985c2301df93fb74f6c3a88158b5319fe13f9acf359a33af597f20d51",
@@ -6065,6 +6245,15 @@
       "textHash": "ea62ab978992282e6c2cbae63c46538482783ce2f356edb7a9521486adba8217",
       "inputHash": "836457f77088e281339094e78764ea99e789428564601e9d8c6c9f99b8fb7ab6"
     },
+    "context-KEN-palm-nut-vulture": {
+      "audioHash": "3cb230ac56118ec7f811b0c22c7239b0c41e2f7f2f10b237579a9f2266c73eff",
+      "sourceHash": "4ade5485932378783f198ea5922582d348fc6bfef6a63c631d13e03c3f9bc5a5",
+      "durationSeconds": 4.6227,
+      "gainDb": 1.33,
+      "url": "/audio/context-KEN-palm-nut-vulture-3cb230ac56118ec7.m4a",
+      "textHash": "6a37a8ac9be34174f03f683c93052007b9772254d090060657e6b3c5721f46ec",
+      "inputHash": "e82b5ce9102546a6b8b4f68eee3ced945f3dc8caed69eacac66ad5e480010b95"
+    },
     "context-TZA-hippo": {
       "audioHash": "2a75461f4be87a096257fcdf3b2896e9653841707d2dab07b25cc458539ed000",
       "sourceHash": "0dc2181d727730f9122865b905ee75d5e8b3819a4785946d7b5c3b63f2f40315",
@@ -6334,6 +6523,15 @@
       "url": "/audio/context-ZAF-boulders-beach-4dc7c5061519547b.m4a",
       "textHash": "5b2213ca06b850bc8b8843d810d2894539cf5d19786616fb5f00d30e8728b5c3",
       "inputHash": "5394c9e9b613b7f1a2810642c2148f612926a11f68846e8d30a296ee69da4471"
+    },
+    "context-ZAF-palm-nut-vulture": {
+      "audioHash": "8e32c28bd3263db1700b8afbf17b8a924dccfbcd1154eb252dd39c50d68da33a",
+      "sourceHash": "9c244735778199e9a286d2f031b29e2f2fb749dbfe2b5e8167e9adb0584ffe1a",
+      "durationSeconds": 4.5279,
+      "gainDb": 2.1,
+      "url": "/audio/context-ZAF-palm-nut-vulture-8e32c28bd3263db1.m4a",
+      "textHash": "0c3f5fa630ff68b75bc36e6c739e122c9e96919e22b723395dbfc01f6e1a718b",
+      "inputHash": "50459aab60af673477fd7a38271330c2fbb7704c0f058bdfa9ab8d499ee040b4"
     },
     "context-MDG-lemur": {
       "audioHash": "987fae341afd493432b2d65a50455dd2af9b87e346b0270f2ad8cd9d869a454b",
@@ -6668,6 +6866,33 @@
       "textHash": "1c7bca0f1696ace315882038bd84b770426d4cc934148757cde8d4264763517e",
       "inputHash": "3d1e2ded6bfe8cc9c7a5b968832642ee281f5160889e5a560f1d7ff2e20f8741"
     },
+    "context-CAN-golden-eagle": {
+      "audioHash": "7e9eedcfcdb0ab0e4002167e1751bc317897de2c7f41a59ce1269042b65e8493",
+      "sourceHash": "a26e813fa45c1f9435dd90f3b6938592aa65260b528792eb8df735d691796492",
+      "durationSeconds": 4.4318,
+      "gainDb": 0.27,
+      "url": "/audio/context-CAN-golden-eagle-7e9eedcfcdb0ab0e.m4a",
+      "textHash": "f6e65524a623403a1915f96e5f586005e403fbe3faf413c4a4c2dee2c2864254",
+      "inputHash": "2c1965eae5fe2a34dca92c2c91a2a76857c191b355414afe5635ece351c381a3"
+    },
+    "context-CAN-peregrine-falcon": {
+      "audioHash": "08062e1e382eba19551e4a55e1d119736d4c879df4a7af29876274aea88a0a76",
+      "sourceHash": "885be09e1c4029b69bc3aa8ace76df79320e43998320bf1381bb1c57a416c76d",
+      "durationSeconds": 5.3398,
+      "gainDb": 1.28,
+      "url": "/audio/context-CAN-peregrine-falcon-08062e1e382eba19.m4a",
+      "textHash": "e9e5b8bc177e77c5c3b8ed38273cee3ad8d6a977af19e10038cedea0dbf63f02",
+      "inputHash": "3e4f4ad2409e992fbd928ef7c01b896762fa94fe6b38acc642267d98ec4b7b30"
+    },
+    "context-CAN-osprey": {
+      "audioHash": "bac97afc6d5b21d6b865edd0939fbb33a219b1e63c31da1039177aca3ff73d4e",
+      "sourceHash": "76d9824cb663bcbf1db4f5e562ba7b35d91391f8eadd016d7dcd7e801dcd68c2",
+      "durationSeconds": 4.527,
+      "gainDb": 0.41,
+      "url": "/audio/context-CAN-osprey-bac97afc6d5b21d6.m4a",
+      "textHash": "c7edfee552a9cba177fe70ac317dbb345bb87c83c4b3b92a979d152cde7b9314",
+      "inputHash": "01a9b1c1f5e28b4a4660a515b45a13fa71e7bd2d2e865caebb12b97681cfb8a1"
+    },
     "context-USA-polar-bear": {
       "audioHash": "8b80772d9a093f412de36aea01f04b3e0b0a2a3884ac9aa545d3b7ffa5209e5c",
       "sourceHash": "6963c5fc30e1efa06887835d135f18508adade86461b34301d260038f2cc0440",
@@ -6991,6 +7216,33 @@
       "url": "/audio/context-USA-striped-cucumber-beetle-adf7d407a3cab423.m4a",
       "textHash": "6d9479dae05883d4a201e39f695364c0407e78991ce3db3a9e467c92fbc8fa0b",
       "inputHash": "ff223ee30344a555a6c87c77d450b740f08c18985352f451344aa20557015a5e"
+    },
+    "context-USA-golden-eagle": {
+      "audioHash": "bb11c3939676659c1cddb667fcaee75a677a63852b2ad1b648d754ffa791bcae",
+      "sourceHash": "b64423634d10f216feb82ae6fa33461d3ae7d27b4919c58c1601b04f03c2975c",
+      "durationSeconds": 4.5753,
+      "gainDb": 1.38,
+      "url": "/audio/context-USA-golden-eagle-bb11c3939676659c.m4a",
+      "textHash": "cc8cb4fb035071f2c56af5f5013ea0b54cf330fe4f9ee484ee44ff9b1e8b5ad3",
+      "inputHash": "35913f7700b1588d0a18c36954db456b6f4f6f08db963b9ca4b5e1b8f495e60c"
+    },
+    "context-USA-peregrine-falcon": {
+      "audioHash": "ab10a2cdc258e294363e3b21981265a4b40371d8cbd2a796689051fb4b06b4f2",
+      "sourceHash": "5d008c37d92b7b9d6dcffd00dd32d9cd079fc1365c4552cc31145ef225811927",
+      "durationSeconds": 4.8624,
+      "gainDb": 1.9,
+      "url": "/audio/context-USA-peregrine-falcon-ab10a2cdc258e294.m4a",
+      "textHash": "6ae0f1520dc06c4a019b77225f49b5edd0d1ae8d799485d0feece5992b07aa79",
+      "inputHash": "f78e76c6769870c18aba4642d9f266ed4f91afb25eec679175a61fa3b6fb0f2f"
+    },
+    "context-USA-osprey": {
+      "audioHash": "8d7d87bd15519d7594328e2c0c365d17b648ee722b34b4c1e3df892ca555af63",
+      "sourceHash": "266f1f4af5806a13989e1219ede8194a5cbfc1fef1205cb51768e6528098f9da",
+      "durationSeconds": 4.2882,
+      "gainDb": 1.49,
+      "url": "/audio/context-USA-osprey-8d7d87bd15519d75.m4a",
+      "textHash": "f5af358b1630c155067c677c61d54c273f0eb3b43fb8e56120f475202f0ad111",
+      "inputHash": "4c1899924fdb7b7ab48de5b9636451d429147a83bb68b6fc4bc625ba3f7c1593"
     },
     "context-MEX-bald-eagle": {
       "audioHash": "6663c60bb94d35983565234402fcbbc78767170b0a702ac251eeb3c4c56ed25c",
@@ -8962,6 +9214,15 @@
       "url": "/audio/context-UGA-bwindi-forest-c0d66d44840ae771.m4a",
       "textHash": "b7b9abf87923c6083b8adea3ce3fca49504944bece204e2fcd445aa5950a7c53",
       "inputHash": "863e09b1e77cd332f73c6cc45c76667f90ccf72f1697a80ec671b975457ab337"
+    },
+    "context-UGA-palm-nut-vulture": {
+      "audioHash": "5126ffae295347690ae1c1ad043e2c5d8e973fdbeff505bb45caaa2f51c72c00",
+      "sourceHash": "2af1dffc705c7a7507c746c627b1b573f817718f3e45bdecda7561c4c10bb8dc",
+      "durationSeconds": 5.1005,
+      "gainDb": 2.29,
+      "url": "/audio/context-UGA-palm-nut-vulture-5126ffae29534769.m4a",
+      "textHash": "bc7d4cc564adeb66e6ef3e40e3bece9b3a2af61a075108f565f0f75853b157bb",
+      "inputHash": "57a137e36c2b596f1721a4317ea7d55caf823f669463e4b2d077b26b01ec54cc"
     },
     "context-RWA-hippo": {
       "audioHash": "b4be39855b727b652a7ba862963a33f0f7a01d4362645014f62e8ba4dccfe1ad",

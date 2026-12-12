@@ -182,7 +182,8 @@ entries.push(...morePlaces);
 import {moreNature} from './more-nature.js';
 entries.push(...moreNature);
 import {reptileAdditions} from './reptile-additions.js';
-entries.push(...reptileAdditions);
+import {raptorAdditions} from './raptor-additions.js';
+entries.push(...reptileAdditions,...raptorAdditions);
 // Point symbols keep small islands visible where the simplified base map omits them.
 const smallIslandNames={'aldabra-giant-tortoise':'阿尔达布拉环礁','blue-footed-booby':'北西摩岛','rapa-nui-moai':'拉帕努伊岛'};
 for(const item of entries)if(smallIslandNames[item.id])item.islandLabel=smallIslandNames[item.id];
@@ -190,6 +191,7 @@ for(const item of entries)if(smallIslandNames[item.id])item.islandLabel=smallIsl
 // Familiar names are searchable without changing the scientific identification.
 const commonAliases={
  'panda':['熊猫'], 'indian-rhino':['印度犀牛','犀牛'], 'white-rhino':['白犀牛','方吻犀','犀牛'],
+ 'bald-eagle':['白头鹰','白頭海雕','Haliaeetus leucocephalus'],
  'black-rhino':['黑犀','犀牛'], 'peacock':['孔雀','印度孔雀'], 'kiwi':['几维鸟','奇异鸟'],
  'kangaroo':['袋鼠'], 'capybara':['卡皮巴拉'], 'camel':['骆驼','双峰骆驼'],
  'dromedary':['骆驼','单峰骆驼'], 'golden-monkey':['金丝猴'], 'dung-beetle':['蜣螂','屎壳郎'],

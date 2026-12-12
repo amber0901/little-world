@@ -1,38 +1,38 @@
 {
-  "entries": 277,
-  "assets": 283,
+  "entries": 284,
+  "assets": 290,
   "familyPhotos": 10,
-  "referenceSourceBytes": 63391004,
+  "referenceSourceBytes": 64265887,
   "familyOriginalBytes": 13224882,
-  "allLargeJpegBytes": 47625570,
-  "allLargeWebpBytes": 38855552,
-  "primaryMapJpegBytes": 1490791,
-  "primaryMapWebpBytes": 1257488,
-  "publishedMediaBytes": 135398862,
+  "allLargeJpegBytes": 48335207,
+  "allLargeWebpBytes": 39236470,
+  "primaryMapJpegBytes": 1513274,
+  "primaryMapWebpBytes": 1271746,
+  "publishedMediaBytes": 136987929,
   "familyLargeWebpBytes": 1117098,
   "familyPublishedBytes": 4269089,
   "gzipIndexes": {
     "images.json": {
-      "raw": 437530,
-      "gzip": 46888
+      "raw": 448901,
+      "gzip": 48079
     },
     "audio.json": {
-      "raw": 21009,
-      "gzip": 7797
+      "raw": 21469,
+      "gzip": 7958
     },
     "audio-contexts.json": {
-      "raw": 53757,
-      "gzip": 15083
+      "raw": 55495,
+      "gzip": 15582
     },
     "world.geojson": {
       "raw": 218498,
       "gzip": 75184
     }
   },
-  "storyAudioCount": 359,
-  "countryIntroductionCount": 700,
-  "storyAudioBytes": 67777148,
-  "countryIntroductionBytes": 30514843,
+  "storyAudioCount": 366,
+  "countryIntroductionCount": 722,
+  "storyAudioBytes": 69348378,
+  "countryIntroductionBytes": 31350951,
   "ipadOptimization": {
     "version": "2.4.0",
     "targetSafari": "14",

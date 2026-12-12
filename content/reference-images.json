@@ -2813,5 +2813,82 @@
     "kind": "photo",
     "fit": "contain",
     "caption": "加拉帕戈斯象龟 · 类群参考照片"
+  },
+  "golden-eagle": {
+    "sourceFile": "materials/reference-images/golden-eagle.jpg",
+    "id": "ref-golden-eagle",
+    "origin": "reference",
+    "artist": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_(Switzerland)_Photo_by_Giles_Laurent.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg/960px-015_Wild_Golden_Eagle_in_flight_at_Pfyn-Finges_%28Switzerland%29_Photo_by_Giles_Laurent.jpg",
+    "kind": "photo"
+  },
+  "black-eared-kite": {
+    "sourceFile": "materials/reference-images/black-eared-kite.jpg",
+    "id": "ref-black-eared-kite",
+    "origin": "reference",
+    "artist": "sota from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Milvus_migrans_lineatus_Enoshima.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Milvus_migrans_lineatus_Enoshima.jpg/960px-Milvus_migrans_lineatus_Enoshima.jpg",
+    "kind": "photo"
+  },
+  "peregrine-falcon": {
+    "sourceFile": "materials/reference-images/peregrine-falcon.jpg",
+    "id": "ref-peregrine-falcon",
+    "origin": "reference",
+    "artist": "Mykola Swarnyk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg/960px-Falco_peregrinus_m_Humber_Bay_Park_Toronto.jpg",
+    "kind": "photo"
+  },
+  "palm-nut-vulture": {
+    "sourceFile": "materials/reference-images/palm-nut-vulture.jpg",
+    "id": "ref-palm-nut-vulture",
+    "origin": "reference",
+    "artist": "Steve Garvie from Dunfermline, Fife, Scotland",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Rainbirder_-_Palm-nut_Vulture.jpg",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Flickr_-_Rainbirder_-_Palm-nut_Vulture.jpg",
+    "kind": "photo"
+  },
+  "cinereous-vulture": {
+    "sourceFile": "materials/reference-images/cinereous-vulture.jpg",
+    "id": "ref-cinereous-vulture",
+    "origin": "reference",
+    "artist": "PJeganathan",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cinereous_Vulture_Aegypius_monachus_Bikaner_Jorbeed_JEG5082.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Cinereous_Vulture_Aegypius_monachus_Bikaner_Jorbeed_JEG5082.jpg/960px-Cinereous_Vulture_Aegypius_monachus_Bikaner_Jorbeed_JEG5082.jpg",
+    "kind": "photo"
+  },
+  "common-kestrel": {
+    "sourceFile": "materials/reference-images/common-kestrel.jpg",
+    "id": "ref-common-kestrel",
+    "origin": "reference",
+    "artist": "Andreas Trepte",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Common_kestrel_falco_tinnunculus.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Common_kestrel_falco_tinnunculus.jpg/960px-Common_kestrel_falco_tinnunculus.jpg",
+    "kind": "photo"
+  },
+  "osprey": {
+    "sourceFile": "materials/reference-images/osprey.jpg",
+    "id": "ref-osprey",
+    "origin": "reference",
+    "artist": "Chuck Homler / Focus On Wildlife",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Osprey_Perched_Snag_Heislerville.jpg",
+    "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Osprey_Perched_Snag_Heislerville.jpg/960px-Osprey_Perched_Snag_Heislerville.jpg",
+    "kind": "photo"
   }
 }

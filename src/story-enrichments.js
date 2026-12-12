@@ -1,6 +1,11 @@
 // Short, independently sourced additions to the existing child-friendly stories.
 // Keep taxonomy and identification notes in the base records unchanged.
 export const storyEnrichments = {
+  'bald-eagle': {
+    alsoKnownAs: ['白头鹰'],
+    funFact: '幼鸟的头和身体大多是褐色的，通常要到大约五岁，才会长出和成鸟一样的白头和白尾。',
+    sources: ['https://www.allaboutbirds.org/guide/Bald_Eagle/id/'],
+  },
   'asian-elephant': {
     learnMore: '喝水时，大象先把水吸进鼻子，再送进嘴里，水并不是从鼻子直接喝进肚子的。',
     sources: ['https://animals.sandiegozoo.org/animals/elephant'],
